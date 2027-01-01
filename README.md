@@ -75,7 +75,18 @@ This repository holds the files the app downloads. **It does not contain the gam
 <a id="credits"></a>
 <img src="media/credits.svg" width="100%" alt="Credits">
 
+<img src="media/credits.png" width="100%" alt="Everyone who helped with Aizo V3">
+
 - **itsRezo**: Aizo V3
+- **Smoky**: the original base of the mod
+- **JackHeller**: programming help, and the counter, hit reaction, whipfist grab and whipfist surf scripts
+- **MysteriousPowers**: the legs fix, the Mercer grunts and the invisible barrier removal
+- **JayChou**: the unhashing method for the motion paths
+- **Nixson**: the modding tools, the attribute idea and the wings package fix
+- **Variant**: various functions
+- **4Nn**: special thanks
+- **Polaris**: skin creator
+- **Vasto Lorde**: ideas
 - **Pablo**: P2 Remaster ([MIT](P2Remaster-LICENSE.txt), [notices](P2Remaster-README.txt))
 - **Philip Rebohle and contributors**: [DXVK](https://github.com/doitsujin/dxvk) (zlib)
 - **gibbed**: the spawner in the debug menu

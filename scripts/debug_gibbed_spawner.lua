@@ -10,7 +10,7 @@ local gibbed_spawner_types =
 --Infected
 "Brawler","BrawlerArmoured","BrawlerEvader","SummonedBrawler","UndergroundBrawler","BrawlerPackLeader",
 "Infected1Pedestrian","Infected1FemalePedestrian","AI_Infected1_Male1","Infected1AI","infected3_Slammer",
-"infected3_Slammer_Buff","infected3_Hammerer","infected3_Hammerer_Buff","flyer","nis_flyer","Hydra","MotherHydra",
+"infected3_Hammerer","flyer","nis_flyer","Hydra","MotherHydra",
 "Leader","behemoth",
 
 --evolved
@@ -24,7 +24,7 @@ local gibbed_spawner_types =
   "SoldierHeadGearGasMaskNoSatchels", "SoldierPedestrian",
   "SoldierCollectibleRagdollTemplate", "BlackwatchBaseDestruction", "KeyCommander",
   "Blackwatch", "nis_Blackwatch", "BlackwatchCommander", "BlackwatchNoRifle",
-  "SuperSoldier", "OrionSuperSoldier", "uav",
+  "SuperSoldier", "uav",
   "BlackwatchPilot", "BwOfficer", "TheHunter", "BwOfficerFull","BwOfficerFullNoGun","BwOfficerFullV2","BwOfficerFullV2NoGun","BwOfficerFullV3","BwOfficerFullV3NoGun","bw_plain_clothes_01","bw_plain_clothes_02", "riley", "nis_riley",
 
 --vehicles
@@ -243,16 +243,6 @@ function GO_SPAWN_INFECTED3_SLAMMER()
 local pos,dir = ai_GetCentrePos()
 ai_NonManaged_Spawn_CPP( "INFECTED3_SLAMMER_PACKAGE" .. util_GetUniqueName(), "infected3_Slammer", pos, Vector( 0, 0, 1 ), "" )
   --INFECTED3_SLAMMER_PACKAGE = ai_NonManaged_Spawn_CPP("INFECTED3_SLAMMER_PACKAGE", "infected3_Slammer", go_GetPosition(PLAYER), go_GetOrientation(PLAYER), "")
-end
-function GO_SPAWN_INFECTED3_HAMMERER_BUFF()
-local pos,dir = ai_GetCentrePos()
-ai_NonManaged_Spawn_CPP( "INFECTED3_HAMMERER_BUFF_PACKAGE" .. util_GetUniqueName(), "infected3_Slammer_Buff", pos, Vector( 0, 0, 1 ), "" )
-  --INFECTED3_HAMMERER_BUFF_PACKAGE = ai_NonManaged_Spawn_CPP("INFECTED3_HAMMERER_BUFF_PACKAGE", "infected3_Slammer_Buff", go_GetPosition(PLAYER), go_GetOrientation(PLAYER), "")
-end
-function GO_SPAWN_INFECTED3_SLAMMER_BUFF()
-local pos,dir = ai_GetCentrePos()
-ai_NonManaged_Spawn_CPP( "INFECTED3_SLAMMER_BUFF_PACKAGE" .. util_GetUniqueName(), "infected3_Hammerer_Buff", pos, Vector( 0, 0, 1 ), "" )
-  --INFECTED3_SLAMMER_BUFF_PACKAGE = ai_NonManaged_Spawn_CPP("INFECTED3_SLAMMER_BUFF_PACKAGE", "infected3_Hammerer_Buff", go_GetPosition(PLAYER), go_GetOrientation(PLAYER), "")
 end
 function GO_SPAWN_EVOLVED_LANCER()
 local pos,dir = ai_GetCentrePos()

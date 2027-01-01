@@ -118,18 +118,6 @@ return
   },
   
   {
-    Label = "@GO_SPAWN_INFECTED3_HAMMERER_BUFF",
-    Function = "GO_SPAWN_INFECTED3_HAMMERER_BUFF",
-    ExitOnSelect = true,
-  },
-  
-  {
-    Label = "@GO_SPAWN_INFECTED3_SLAMMER_BUFF",
-    Function = "GO_SPAWN_INFECTED3_SLAMMER_BUFF",
-    ExitOnSelect = true,
-  },
-  
-  {
     Label = "@GO_SPAWN_EVOLVED_BASIC_GENERIC",
     Function = "GO_SPAWN_EVOLVED_BASIC_GENERIC",
     ExitOnSelect = true,

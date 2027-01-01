@@ -84,7 +84,7 @@ function gibbed_Dilation_Set(target)
   gameflow_DebugTimeDilation(gibbed_Dilation_Value)
 end
 
-return
+local settings =
 {
   {
     Label = "Spawn Type",
@@ -295,3 +295,22 @@ return
     },
   },
 }
+
+-- Aizo V3: what is used while playing comes first, then the camera, then the rest
+local ORDER = { "Time Of Day", "Difficulty", "Instakill", "Time Dilation", "Spawn Type", "Spawn Count", "Award EP levels",
+  "Set Current Consume Spec", "New Jump Mechanic", "Special Attack Glow", "Toggle Targeting", "Invert Camera X", "Invert Camera Y" }
+local sorted, used = {}, {}
+for _, label in ipairs(ORDER) do
+  for i, item in ipairs(settings) do
+    if not used[i] and string.gsub(item.Label, "^@", "") == label then
+      used[i] = true
+      sorted[#sorted + 1] = item
+    end
+  end
+end
+for i, item in ipairs(settings) do
+  if not used[i] then
+    sorted[#sorted + 1] = item
+  end
+end
+return sorted
